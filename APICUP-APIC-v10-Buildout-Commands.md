@@ -14,14 +14,15 @@ More details to each command may be found in their perspective documentations:
 - Create the ssh key pair to be assigned to the ssh-keyfiles section: https://www.ssh.com/academy/ssh/putty/windows/puttygen
 
 ## Buildout Commands
-1. Start by creating the project:  
+1. Start by creating the project space:  
 ```
 apicup init myProject
 cd myProject
 ```  
 
-2. Update the inputs from the commands below for your environment and run the commands inside the *myProject* directory:  
-     2a. Management subsys:  
+Update the inputs from the commands below for your environment and run the commands inside the *myProject* directory:  
+
+2. Management subsys:  
 ```
 apicup subsys create mgmt management
 apicup subsys set mgmt deployment-profile={n1xc4.m16 or n3xc4.16]
@@ -39,15 +40,17 @@ apicup subsys set mgmt default-password="input_default_password"
 apicup hosts create mgmt input_vm_hostname input_password
 apicup iface create mgmt input_vm_hostname eth0 input_vm_ip/input_subnet input_default_gateway
 apicup subsys get mgmt --validate
+
 ```  
 
 After validating everything is successful, create all the artifacts (ISO will be created within the mgmtplan-out directory) with the following command:  
 ```
 set PATH="c:\Program Files (x86)\cdrtools";%PATH%
 apicup subsys install mgmt --out mgmtplan-out
-```  
 
-     2b. Analytics subsys:  
+```  
+  
+3. Analytics subsys:  
 ```
 apicup subsys create analyt analytics
 apicup subsys set analyt deployment-profile={n1xc4.m16 or n3xc4.16]
@@ -61,13 +64,17 @@ apicup subsys set analyt default-password="input_default_password"
 apicup hosts create analyt input_vm_hostname input_password
 apicup iface create analyt input_vm_hostname eth0 input_vm_ip/input_subnet input_default_gateway
 apicup subsys get analyt --validate
+
 ```  
 After validating everything is successful, create all the artifacts (ISO will be created within the analytplan-out directory) with the following command:  
+
 ```
 set PATH="c:\Program Files (x86)\cdrtools";%PATH%
 apicup subsys install analyt --out analytplan-out
+
 ```  
-     2c. Portal subsys:  
+
+4. Portal subsys:  
 ```
 apicup subsys create port portal
 apicup subsys set port deployment-profile={n1xc4.m16 or n3xc4.16]
@@ -80,10 +87,13 @@ apicup subsys set port ssh-keyfiles="input_public_key_directory"
 apicup hosts create port input_vm_hostname password
 apicup iface create port input_vm_hostname eth0 input_vm_ip/input_subnet input_default_gateway
 apicup subsys get port --validate
+
 ```  
- 
+
 After validating everything is successful, create all the artifacts (ISO will be created within the portplan-out directory) with the following command:  
+
 ```
 set PATH="c:\Program Files (x86)\cdrtools";%PATH%
 apicup subsys install port --out portplan-out
+
 ```
