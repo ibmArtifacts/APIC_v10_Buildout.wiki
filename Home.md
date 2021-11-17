@@ -1,9 +1,9 @@
 The purpose of the follow details are to simplify the instructions to build out the apiconnect-up-v10.yml file and ISO files for APIC v10 installation.  
 
 More details to each command may be found in their perspective documentations:  
-[Configuring the Management subsystem](https://www.ibm.com/docs/en/api-connect/10.0.1.x?topic=subsystem-deploying-management-ova-file)
-[Configuring the Analytics subsystem](https://www.ibm.com/docs/en/api-connect/10.0.1.x?topic=subsystem-configuring-analytics)
-[Configuring the Developer Portal subsystem](https://www.ibm.com/docs/en/api-connect/10.0.1.x?topic=portal-configuring-developer-subsystem)
+[Configuring the Management subsystem](https://www.ibm.com/docs/en/api-connect/10.0.1.x?topic=subsystem-deploying-management-ova-file)  
+[Configuring the Analytics subsystem](https://www.ibm.com/docs/en/api-connect/10.0.1.x?topic=subsystem-configuring-analytics)  
+[Configuring the Developer Portal subsystem](https://www.ibm.com/docs/en/api-connect/10.0.1.x?topic=portal-configuring-developer-subsystem)  
 
 Prerequisites:
 - If on Windows, ensure cygwin/openssl, putty/puttygen, and cdrtools are installed:
@@ -63,7 +63,7 @@ apicup iface create analyt input_vm_hostname eth0 input_vm_ip/input_subnet input
 apicup subsys get analyt --validate
 ```  
 -------------
-After validating everything is successful, create all the artifacts (ISO will be created within the mgmtplan-out directory) with the following command:  
+After validating everything is successful, create all the artifacts (ISO will be created within the analytplan-out directory) with the following command:  
 ```
 set PATH="c:\Program Files (x86)\cdrtools";%PATH%
 apicup subsys install analyt --out analytplan-out
@@ -83,6 +83,7 @@ apicup iface create port input_vm_hostname eth0 input_vm_ip/input_subnet input_d
 apicup subsys get port --validate
 ```  
 -----  
+After validating everything is successful, create all the artifacts (ISO will be created within the portplan-out directory) with the following command:  
 ```
 set PATH="c:\Program Files (x86)\cdrtools";%PATH%
 apicup subsys install port --out portplan-out
