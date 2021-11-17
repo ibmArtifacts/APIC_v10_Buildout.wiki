@@ -5,7 +5,7 @@ More details to each command may be found in their perspective documentations:
 [Configuring the Analytics subsystem](https://www.ibm.com/docs/en/api-connect/10.0.1.x?topic=subsystem-configuring-analytics)  
 [Configuring the Developer Portal subsystem](https://www.ibm.com/docs/en/api-connect/10.0.1.x?topic=portal-configuring-developer-subsystem)  
 
-Prerequisites:
+## Prerequisites:
 - If on Windows, ensure cygwin/openssl, putty/puttygen, and cdrtools are installed:
 	- cygwin/openssl will be used to created a hashed password: https://www.ibm.com/docs/en/api-connect/10.0.1.x?topic=connect-requirements-initial-deployment-vmware#overview_vmware_reqs__hashed_pwd
 	- putty/puttygen will be used to create ssh key pairs to secure and log into the vms.
@@ -13,13 +13,14 @@ Prerequisites:
 - Create a hashed password to be used later in the default-password section: openssl passwd -1 input_password
 - Create the ssh key pair to be assigned to the ssh-keyfiles section and input the file location: https://www.ssh.com/academy/ssh/putty/windows/puttygen
 
+## Buildout Scripts  
 1. Start by creating the project:  
 ```
 apicup init myProject
 cd myProject
 ```  
 
-2. Update the inputs from the commands below for your environment and run the commands inside the myProject directory:  
+2. Update the inputs from the commands below for your environment and run the commands inside the *myProject* directory:  
 
 2a. Management subsys:  
 ```
