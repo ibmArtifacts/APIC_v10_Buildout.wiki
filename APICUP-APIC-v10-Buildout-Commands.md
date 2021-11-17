@@ -40,8 +40,8 @@ apicup subsys set mgmt default-password="input_default_password"
 apicup hosts create mgmt input_vm_hostname input_password
 apicup iface create mgmt input_vm_hostname eth0 input_vm_ip/input_subnet input_default_gateway
 apicup subsys get mgmt --validate
-```
--------------  
+```  
+
 After validating everything is successful, create all the artifacts (ISO will be created within the mgmtplan-out directory) with the following command:  
 ```
 set PATH="c:\Program Files (x86)\cdrtools";%PATH%
@@ -63,7 +63,6 @@ apicup hosts create analyt input_vm_hostname input_password
 apicup iface create analyt input_vm_hostname eth0 input_vm_ip/input_subnet input_default_gateway
 apicup subsys get analyt --validate
 ```  
--------------
 After validating everything is successful, create all the artifacts (ISO will be created within the analytplan-out directory) with the following command:  
 ```
 set PATH="c:\Program Files (x86)\cdrtools";%PATH%
@@ -83,7 +82,7 @@ apicup hosts create port input_vm_hostname password
 apicup iface create port input_vm_hostname eth0 input_vm_ip/input_subnet input_default_gateway
 apicup subsys get port --validate
 ```  
------  
+ 
 After validating everything is successful, create all the artifacts (ISO will be created within the portplan-out directory) with the following command:  
 ```
 set PATH="c:\Program Files (x86)\cdrtools";%PATH%
