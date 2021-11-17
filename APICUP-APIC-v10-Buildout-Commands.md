@@ -5,7 +5,7 @@ More details to each command may be found in their perspective documentations:
 [Configuring the Analytics subsystem](https://www.ibm.com/docs/en/api-connect/10.0.1.x?topic=subsystem-configuring-analytics)  
 [Configuring the Developer Portal subsystem](https://www.ibm.com/docs/en/api-connect/10.0.1.x?topic=portal-configuring-developer-subsystem)  
 
-## Prerequisites:
+## Prerequisites
 - If using apicup on Windows, ensure cygwin/openssl, putty/puttygen, and cdrtools are installed:
 	- cygwin/openssl will be used to created a hashed password: [Setting and using a hashed default password](https://www.ibm.com/docs/en/api-connect/10.0.1.x?topic=connect-requirements-initial-deployment-vmware#overview_vmware_reqs__hashed_pwd)
 	- putty/puttygen will be used to create ssh key pairs to secure and log into the vms.
@@ -22,7 +22,7 @@ cd myProject
 
 Update the inputs from the commands below for your environment and run the commands inside the *myProject* directory:  
 
-2. Management subsys:  
+2. Management subsys commands:  
 ```
 apicup subsys create mgmt management
 apicup subsys set mgmt deployment-profile={n1xc4.m16 or n3xc4.16]
@@ -50,7 +50,7 @@ apicup subsys install mgmt --out mgmtplan-out
 
 ```  
   
-3. Analytics subsys:  
+3. Analytics subsys commands:  
 ```
 apicup subsys create analyt analytics
 apicup subsys set analyt deployment-profile={n1xc4.m16 or n3xc4.16]
@@ -74,7 +74,7 @@ apicup subsys install analyt --out analytplan-out
 
 ```  
 
-4. Portal subsys:  
+4. Portal subsys commands:  
 ```
 apicup subsys create port portal
 apicup subsys set port deployment-profile={n1xc4.m16 or n3xc4.16]
