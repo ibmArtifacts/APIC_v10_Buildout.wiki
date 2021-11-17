@@ -14,7 +14,7 @@ More details to each command may be found in their perspective documentations:
 - Create the ssh key pair to be assigned to the ssh-keyfiles section: [Using PuTTYgen on Windows to generate SSH key pairs](https://www.ssh.com/academy/ssh/putty/windows/puttygen)
 
 ## Buildout Commands
-### Create the project space:  
+### Create the project space  
 ```
 apicup init myProject
 cd myProject
@@ -22,7 +22,7 @@ cd myProject
 
 Update the inputs from the commands below for your environment and run the commands inside the *myProject* directory:  
 
-### Management subsys commands:  
+### Management subsys commands  
 ```
 apicup subsys create mgmt management
 apicup subsys set mgmt deployment-profile={n1xc4.m16 or n3xc4.16]
@@ -50,7 +50,7 @@ apicup subsys install mgmt --out mgmtplan-out
 
 ```  
   
-### Analytics subsys commands:  
+### Analytics subsys commands  
 ```
 apicup subsys create analyt analytics
 apicup subsys set analyt deployment-profile={n1xc4.m16 or n3xc4.16]
@@ -74,7 +74,7 @@ apicup subsys install analyt --out analytplan-out
 
 ```  
 
-### Portal subsys commands:  
+### Portal subsys commands  
 ```
 apicup subsys create port portal
 apicup subsys set port deployment-profile={n1xc4.m16 or n3xc4.16]
