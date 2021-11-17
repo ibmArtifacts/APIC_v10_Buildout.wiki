@@ -6,12 +6,12 @@ More details to each command may be found in their perspective documentations:
 [Configuring the Developer Portal subsystem](https://www.ibm.com/docs/en/api-connect/10.0.1.x?topic=portal-configuring-developer-subsystem)  
 
 ## Prerequisites:
-- If on Windows, ensure cygwin/openssl, putty/puttygen, and cdrtools are installed:
+- If using apicup on Windows, ensure cygwin/openssl, putty/puttygen, and cdrtools are installed:
 	- cygwin/openssl will be used to created a hashed password: https://www.ibm.com/docs/en/api-connect/10.0.1.x?topic=connect-requirements-initial-deployment-vmware#overview_vmware_reqs__hashed_pwd
 	- putty/puttygen will be used to create ssh key pairs to secure and log into the vms.
 	- cdrtools will be used to create the isos files.
-- Create a hashed password to be used later in the default-password section: openssl passwd -1 input_password
-- Create the ssh key pair to be assigned to the ssh-keyfiles section and input the file location: https://www.ssh.com/academy/ssh/putty/windows/puttygen
+- Create a hashed password to be used later in the default-password sections: openssl passwd -1 input_password
+- Create the ssh key pair to be assigned to the ssh-keyfiles section: https://www.ssh.com/academy/ssh/putty/windows/puttygen
 
 ## Buildout Commands
 1. Start by creating the project:  
