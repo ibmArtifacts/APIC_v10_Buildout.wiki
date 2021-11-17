@@ -13,7 +13,7 @@ More details to each command may be found in their perspective documentations:
 - Create a hashed password to be used later in the default-password section: openssl passwd -1 input_password
 - Create the ssh key pair to be assigned to the ssh-keyfiles section and input the file location: https://www.ssh.com/academy/ssh/putty/windows/puttygen
 
-## Buildout Scripts  
+## Buildout Commands
 1. Start by creating the project:  
 ```
 apicup init myProject
@@ -21,8 +21,7 @@ cd myProject
 ```  
 
 2. Update the inputs from the commands below for your environment and run the commands inside the *myProject* directory:  
-
-2a. Management subsys:  
+     2a. Management subsys:  
 ```
 apicup subsys create mgmt management
 apicup subsys set mgmt deployment-profile={n1xc4.m16 or n3xc4.16]
@@ -48,7 +47,7 @@ set PATH="c:\Program Files (x86)\cdrtools";%PATH%
 apicup subsys install mgmt --out mgmtplan-out
 ```  
 
-2b. Analytics subsys:  
+     2b. Analytics subsys:  
 ```
 apicup subsys create analyt analytics
 apicup subsys set analyt deployment-profile={n1xc4.m16 or n3xc4.16]
@@ -68,7 +67,7 @@ After validating everything is successful, create all the artifacts (ISO will be
 set PATH="c:\Program Files (x86)\cdrtools";%PATH%
 apicup subsys install analyt --out analytplan-out
 ```  
-2c. Portal subsys:  
+     2c. Portal subsys:  
 ```
 apicup subsys create port portal
 apicup subsys set port deployment-profile={n1xc4.m16 or n3xc4.16]
