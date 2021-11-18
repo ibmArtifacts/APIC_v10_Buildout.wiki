@@ -1,6 +1,6 @@
 The purpose of the follow details are to simplify the instructions to build out the apiconnect-up-v10.yml file and ISO files for APIC v10 installation.  
 
-More details to each command may be found in their perspective documentations:  
+More details to each command may be found in their respective documentations:  
 [Configuring the Management subsystem](https://www.ibm.com/docs/en/api-connect/10.0.1.x?topic=subsystem-deploying-management-ova-file)  
 [Configuring the Analytics subsystem](https://www.ibm.com/docs/en/api-connect/10.0.1.x?topic=subsystem-configuring-analytics)  
 [Configuring the Developer Portal subsystem](https://www.ibm.com/docs/en/api-connect/10.0.1.x?topic=portal-configuring-developer-subsystem)  
