@@ -30,8 +30,8 @@ apicup subsys set mgmt deployment-profile={n1xc4.m16 or n3xc4.16]
 apicup subsys set analyt license-use=[nonproduction or production]
 apicup subsys set mgmt search-domain=input_search_domain
 apicup subsys set mgmt dns-servers=input_dns
-apicup subsys set mgmt platform-api=platform_url
-apicup subsys set mgmt consumer-api=consumer_url
+apicup subsys set mgmt platform-api=input_platform_url
+apicup subsys set mgmt consumer-api=input_consumer_url
 apicup subsys set mgmt cloud-admin-ui=input_cmc_url
 apicup subsys set mgmt api-manager-ui=input_apim_url
 apicup subsys set mgmt hub input_hub_url
