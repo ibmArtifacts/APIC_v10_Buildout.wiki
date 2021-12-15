@@ -105,7 +105,7 @@ apicup subsys install port --out portplan-out
 # 2. Deploying APIC OVAs with ISOs
 This section will showcase deploying the APIC OVAs and adding the ISOs to the cdrom of each APIC subsystem.  
 
-### 2a. Management OVA
+### 2a. Management OVA Deployment
 1. Log into vCenter/vSphere and navigate to the VMs and Templates section.  
 ![image](https://user-images.githubusercontent.com/66093865/146127345-5e640cab-15aa-479e-b469-e6c681b8cfd8.png)  
 
@@ -152,7 +152,7 @@ This section will showcase deploying the APIC OVAs and adding the ISOs to the cd
 Follow the same directions for the analytics and portal OVAs.
   
   
-## 4. Validating APIC post deployment and Initial Configurations  
+# 4. Validating APIC post deployment and Initial Configurations  
 Once each subsystem has completed deploying and have been powered on, you can log into them to check the status.  
 
 ### 4a. Validate Management Subsystem and Initial Configurations 
