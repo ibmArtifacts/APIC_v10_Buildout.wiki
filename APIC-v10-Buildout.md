@@ -1,4 +1,4 @@
-# APICv10 Buildout Commands
+# 1. APICv10 Buildout Commands
 
 The purpose of the follow details are to simplify the instructions to build out the apiconnect-up-v10.yml file and ISO files for APIC v10 installation. 
   
@@ -23,7 +23,7 @@ cd myProject
 ![image](https://user-images.githubusercontent.com/66093865/146126484-76efc3f7-42d6-412b-9a81-c11a7c282779.png)
 
 
-### 1. Creating the ISOs (APIC configurations)
+### Creating the ISOs (APIC configurations)
 Update the inputs from the commands below for your environment and run the commands inside the myProject directory.
 
 ### 1a. Management subsystem:  
@@ -102,7 +102,7 @@ set PATH="c:\Program Files (x86)\cdrtools";%PATH%
 apicup subsys install port --out portplan-out
 ```  
   
-## 2. Deploying APIC OVAs with ISOs
+# 2. Deploying APIC OVAs with ISOs
 This section will showcase deploying the APIC OVAs and adding the ISOs to the cdrom of each APIC subsystem.  
 
 ### 2a. Management OVA
