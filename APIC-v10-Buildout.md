@@ -152,10 +152,10 @@ This section will showcase deploying the APIC OVAs and adding the ISOs to the cd
 Follow the same directions for the analytics and portal OVAs.
   
   
-# 4. Validating APIC post deployment and Initial Configurations  
+# 3. Validating APIC post deployment and Initial Configurations  
 Once each subsystem has completed deploying and have been powered on, you can log into them to check the status.  
 
-### 4a. Validate Management Subsystem and Initial Configurations 
+### 3a. Validate Management Subsystem and Initial Configurations 
 1. Open putty and set the private key of your management server as shown in the diagram below. This is the SSH key pair created in the prerequisites section. Then log in with user: **apicadm**. Then the system will prompt you to enter the password used in the *apicup subsys set mgmt default-password*.  
 ![image](https://user-images.githubusercontent.com/66093865/146130370-b47a80ee-de8c-451e-9301-97c768146642.png)  
 
@@ -174,7 +174,7 @@ Once each subsystem has completed deploying and have been powered on, you can lo
 6. Once the SMTP is completed, assign the smtp object to be used in the notification section of the settings. Navigate to Settings > Notifications and add the SMTP to the Email Server section.  
 ![image](https://user-images.githubusercontent.com/66093865/146131828-a593aac0-c8f7-4739-90b9-64b8bf324bd8.png)  
 
-### 4a. Validate Analytics Subsystem
+### 3b. Validate Analytics Subsystem
 1. Similarly to validating the management subsystem, open putty, set the SSH private key, and log into the analytics server with **apicadm**.  
 ![image](https://user-images.githubusercontent.com/66093865/146132798-2af5d384-28eb-49ba-a9b9-55cb699f9c38.png)  
 
@@ -183,7 +183,7 @@ Once each subsystem has completed deploying and have been powered on, you can lo
 
 To use the analytics subsystem, it must be onboarded to the APIC CM topology, which will be documented later.  
 
-### 4a. Validate Portal Subsystem and Initial Configurations  
+### 3c. Validate Portal Subsystem and Initial Configurations  
 1. Similarly to validating the management subsystem, open putty, set the SSH private key, and log into the portal server with **apicadm**.
 ![image](https://user-images.githubusercontent.com/66093865/146134058-c7c829d3-1de5-46c7-a82f-031a125e4043.png)  
 
