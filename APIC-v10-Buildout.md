@@ -1,4 +1,4 @@
-NOTE: Please use the [Network Assignment Template](https://github.com/ibmArtifacts/APIC_v10_Buildout/wiki/Network-Assignment-template) to establish all APIC subsystem components before starting this section.
+NOTE: Please use the [Network Assignment Template](https://github.com/ibmArtifacts/APIC_v10_Buildout/wiki/Network-Assignment-template) to establish all APIC subsystem endpoints before starting this section.
 
 # 1. APICv10 Buildout Commands
 
