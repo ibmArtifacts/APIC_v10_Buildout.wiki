@@ -102,5 +102,4 @@ set PATH="c:\Program Files (x86)\cdrtools";%PATH%
 apicup subsys install port --out portplan-out
 ```  
   
-  
-You may continue in part [2. Deploying APIC OVAs with ISOs](https://github.com/liamlynk/apicup_apic_v10_buildout/blob/main/2.Deploying_APIC_OVAs_with_ISOs.md)
+
