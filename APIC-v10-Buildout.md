@@ -102,4 +102,93 @@ set PATH="c:\Program Files (x86)\cdrtools";%PATH%
 apicup subsys install port --out portplan-out
 ```  
   
+## 2. Deploying APIC OVAs with ISOs
+This section will showcase deploying the APIC OVAs and adding the ISOs to the cdrom of each APIC subsystem.  
+
+### 2a. Management OVA
+1. Log into vCenter/vSphere and navigate to the VMs and Templates section.  
+![image](https://user-images.githubusercontent.com/66093865/146127345-5e640cab-15aa-479e-b469-e6c681b8cfd8.png)  
+
+2. Click Action and select "Deploy OVA Template".  
+![image](https://user-images.githubusercontent.com/66093865/146127463-2ff55d87-6c02-423c-86ad-0552a07ff15e.png)  
+
+3. Click on the "Local file" radio button and selec tthe OVA file (note: you may have a zip, and within the zip will contain the .ova file).  
+![image](https://user-images.githubusercontent.com/66093865/146127756-2a6d3ab1-36ed-4ff0-9700-7a35da2cc779.png)  
+
+4. Name the Virtual machine name, and click Next.  
+5. In the Select a name and folder, create a folder for yourself and select that for the next steps.  
+6. In the Select a computer resource, select the resource which APIC should use with your ESX layer.  
+![image](https://user-images.githubusercontent.com/66093865/146128057-750d5550-de9e-4554-a8b1-0ad3b1d899c3.png)  
+
+7. Click Next to review the details from the template.  
+![image](https://user-images.githubusercontent.com/66093865/146128137-79c314ec-8d71-43dd-b45d-d82d6fbfd6c3.png)  
+
+8. Click Next again to select configuration and select the t-shirt size required for your environment.  
+![image](https://user-images.githubusercontent.com/66093865/146128218-fce97e28-81a1-4856-9de4-124d8787a6ca.png)  
+
+9. Click Next to select the storage. The recommended storage is Thick provisioning despite the diagram.  
+![image](https://user-images.githubusercontent.com/66093865/146128394-785dd877-297e-48c3-88f8-b7233c7caf1b.png)  
+
+10. Click Next to select the VM network for APIC networking zone.  
+![image](https://user-images.githubusercontent.com/66093865/146128504-57c78ee6-668d-475e-a515-cc2169ab9d99.png)  
+
+11. Click Next and change the customize template if needed. The Management subsystem requires at least 200 GB of disk space.  
+![image](https://user-images.githubusercontent.com/66093865/146128737-63353a6a-81ed-44dd-9db8-e66db048b5d6.png)  
+
+12. Once completed, review the "Ready to complete" section and click finish to deploy the VM.
+
+13. While waiting for the VM to uplaod and deploy, upload the the mgmtplan-out ISO created from the instructions in the previous section of this document into the vSphere storage.  
+![image](https://user-images.githubusercontent.com/66093865/146129190-10fe855b-c3ea-4b4b-b838-00e23b0545c4.png)  
+
+14. Once uploaded, use the ISO in the cdrom by going back to the VMs and Templates section.  
+![image](https://user-images.githubusercontent.com/66093865/146129373-53919a27-c5dc-49a3-a9a9-587624305341.png)  
+
+15. Locate the management OVA that has been uploaded and deployed. Drop down the Actions and click on the Edit Settings...  
+![image](https://user-images.githubusercontent.com/66093865/146129581-5b5920f0-72db-4fa7-af47-c002bd6790f6.png)  
+
+16. In the CD/DVD section, open, and drop down the properties to select Datastore ISO File, and click Browse... to select the ISO file that was just uploaded to the datastore. Enable the "**Connect At Power On**". Click Ok to commit the settings and Power On the VM.
+![image](https://user-images.githubusercontent.com/66093865/146129825-1bc8968e-961d-477d-ae90-22d2d3f28ce0.png)  
+
+Follow the same directions for the analytics and portal OVAs.
+  
+  
+## 4. Validating APIC post deployment and Initial Configurations  
+Once each subsystem has completed deploying and have been powered on, you can log into them to check the status.  
+
+### 4a. Validate Management Subsystem and Initial Configurations 
+1. Open putty and set the private key of your management server as shown in the diagram below. This is the SSH key pair created in the prerequisites section. Then log in with user: **apicadm**. Then the system will prompt you to enter the password used in the *apicup subsys set mgmt default-password*.  
+![image](https://user-images.githubusercontent.com/66093865/146130370-b47a80ee-de8c-451e-9301-97c768146642.png)  
+
+2. Once logged in validate that all the services are up and running for the management with ```sudo apic status``` similar to what is shown in the diagram below.  
+![image](https://user-images.githubusercontent.com/66093865/146130728-d6f1a94f-3940-4b7f-b892-170a721d9ae3.png)  
+
+3. Log into the Cloud Manager (CM) UI at *https://<span></span>your-cloud-admin-ui-url/admin* with the initial credentials **admin / 7iron-hide**. You'll be asked to input an email and change the password after logging in.   
+![image](https://user-images.githubusercontent.com/66093865/146131062-5c93c80b-eaa5-4a71-943e-67e921e390f3.png)  
+
+4. Once the email and password is changed, you will be redirected to the main CM home page.  
+![image](https://user-images.githubusercontent.com/66093865/146131245-d129ef5b-fec6-4d88-a712-46d38e01452a.png)  
+
+5. Ensure you add the SMTP so you could start adding users and creating provider organizations. Navigate to the Resources > Notifications section and Create a SMTP connection.
+![image](https://user-images.githubusercontent.com/66093865/146131530-a0afe6c2-6913-4d1f-a6cc-5530a1721ae9.png)  
+
+6. Once the SMTP is completed, assign the smtp object to be used in the notification section of the settings. Navigate to Settings > Notifications and add the SMTP to the Email Server section.  
+![image](https://user-images.githubusercontent.com/66093865/146131828-a593aac0-c8f7-4739-90b9-64b8bf324bd8.png)  
+
+### 4a. Validate Analytics Subsystem
+1. Similarly to validating the management subsystem, open putty, set the SSH private key, and log into the analytics server with **apicadm**.  
+![image](https://user-images.githubusercontent.com/66093865/146132798-2af5d384-28eb-49ba-a9b9-55cb699f9c38.png)  
+
+2. Then run the ```sudo apic status``` and if you get something like the following, the subsystem has been installed successfully.
+![image](https://user-images.githubusercontent.com/66093865/146133148-f014a3e0-ed12-48de-a4c6-f1b8e89a5132.png)  
+
+To use the analytics subsystem, it must be onboarded to the APIC CM topology, which will be documented later.  
+
+### 4a. Validate Portal Subsystem and Initial Configurations  
+1. Similarly to validating the management subsystem, open putty, set the SSH private key, and log into the portal server with **apicadm**.
+![image](https://user-images.githubusercontent.com/66093865/146134058-c7c829d3-1de5-46c7-a82f-031a125e4043.png)  
+
+2. Once logged in, issue the ```sudo apic status``` command to validate you have something like the following.  
+![image](https://user-images.githubusercontent.com/66093865/146134305-4e8fc626-a187-4582-93e7-13a433183b01.png)
+
+
 
