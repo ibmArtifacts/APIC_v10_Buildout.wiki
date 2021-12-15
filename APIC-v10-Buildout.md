@@ -1,3 +1,5 @@
+NOTE: Please use the [Network Assignment Template](https://github.com/ibmArtifacts/APIC_v10_Buildout/wiki/Network-Assignment-template) to establish all APIC subsystem components before starting this section.
+
 # 1. APICv10 Buildout Commands
 
 The purpose of the follow details are to simplify the instructions to build out the apiconnect-up-v10.yml file and ISO files for APIC v10 installation. 
