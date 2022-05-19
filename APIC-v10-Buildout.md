@@ -60,7 +60,7 @@ apicup subsys install mgmt --out mgmtplan-out
 ### 1b. Analytics subsys:
 ```  
 apicup subsys create analyt analytics
-apicup subsys set analyt deployment-profile={n1xc4.m16 or n3xc4.16]
+apicup subsys set analyt deployment-profile=[n1xc4.m16 or n3xc4.16]
 apicup subsys set analyt license-use=[nonproduction or production]
 apicup subsys set analyt analytics-client=input_analytics_client_url
 apicup subsys set analyt analytics-ingestion=input_analytics_ingestion_url
