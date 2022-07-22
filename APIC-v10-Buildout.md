@@ -14,7 +14,7 @@ Prerequisites:
 	- cygwin/openssl will be used to created a [hashed password](https://www.ibm.com/docs/en/api-connect/10.0.1.x?topic=connect-requirements-initial-deployment-vmware#overview_vmware_reqs__hashed_pwd)  
 	- putty/puttygen will be used to create ssh key pairs to secure and log into the vms.
 	- cdrtools will be used to create the isos files.
-- Create a hashed password to be used later in the *default-password* section: `openssl passwd -1 input_password`
+- Create a hashed password to be used later in the *default-password* section: `openssl passwd -1 input_default_password`
 - Create the ssh key pair to be assigned to the *ssh-keyfiles* section and input the file location. Here's [how to create ssh key pairs using puttyGen](https://www.ssh.com/academy/ssh/putty/windows/puttygen)
 
 ## Start by creating the project:  
