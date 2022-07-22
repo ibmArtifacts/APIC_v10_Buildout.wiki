@@ -43,7 +43,7 @@ apicup subsys set mgmt hub input_hub_url
 apicup subsys set mgmt turnstile input_turnstile_url
 apicup subsys set mgmt ssh-keyfiles="input_public_key_directory"
 apicup subsys set mgmt default-password="input_default_password"
-apicup hosts create mgmt input_vm_hostname input_password
+apicup hosts create mgmt input_vm_hostname input_hd_password
 apicup iface create mgmt input_vm_hostname eth0 input_vm_ip/input_subnet input_default_gateway
 apicup subsys get mgmt --validate
 ```  
@@ -68,7 +68,7 @@ apicup subsys set analyt search-domain=input_search_domain
 apicup subsys set analyt dns-servers=input_dns
 apicup subsys set analyt ssh-keyfiles="input_public_key_directory"
 apicup subsys set analyt default-password="input_default_password"
-apicup hosts create analyt input_vm_hostname input_password
+apicup hosts create analyt input_vm_hostname input_hd_password
 apicup iface create analyt input_vm_hostname eth0 input_vm_ip/input_subnet input_default_gateway
 apicup subsys get analyt --validate
 ```  
@@ -92,7 +92,7 @@ apicup subsys set port portal-www=input_portal_www_url
 apicup subsys set port search-domain=input_search_domain
 apicup subsys set port dns-servers=input_dns
 apicup subsys set port ssh-keyfiles="input_public_key_directory"
-apicup hosts create port input_vm_hostname password
+apicup hosts create port input_vm_hostname input_hd_password
 apicup iface create port input_vm_hostname eth0 input_vm_ip/input_subnet input_default_gateway
 apicup subsys get port --validate
 ```  
