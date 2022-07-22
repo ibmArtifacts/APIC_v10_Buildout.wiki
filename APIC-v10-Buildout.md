@@ -85,7 +85,7 @@ apicup subsys install analyt --out analytplan-out
 ### 1c. Portal subsys:
 ```  
 apicup subsys create port portal
-apicup subsys set port deployment-profile={n1xc4.m16 or n3xc4.16]
+apicup subsys set port deployment-profile=[n1xc4.m16 or n3xc4.16]
 apicup subsys set port license-use=[nonproduction or production]
 apicup subsys set port portal-admin=input_portal_admin_url
 apicup subsys set port portal-www=input_portal_www_url
