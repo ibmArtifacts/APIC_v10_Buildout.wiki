@@ -32,7 +32,7 @@ Update the inputs from the commands below for your environment and run the comma
 ```  
 apicup subsys create mgmt management
 apicup subsys set mgmt deployment-profile=[n1xc4.m16 or n3xc4.16]
-apicup subsys set analyt license-use=[nonproduction or production]
+apicup subsys set mgmt license-use=[nonproduction or production]
 apicup subsys set mgmt search-domain=input_search_domain
 apicup subsys set mgmt dns-servers=input_dns
 apicup subsys set mgmt platform-api=platform_url
